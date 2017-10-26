@@ -1,0 +1,1 @@
+[計算機結構 (習題：Nand2tetris硬體部分) ](https://www.slideshare.net/ccckmit?utm_campaign=profiletracking&utm_medium=sssite&utm_source=ssslideview)
