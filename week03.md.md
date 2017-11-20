@@ -1,3 +1,7 @@
 # 170928
 * Or8Way    
 ![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/21654.jpg?alt=media&token=ba40d950-000e-419a-b94b-dcebe37bf09b)
+* 七段顯示器    
+![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/213.jpg?alt=media&token=01936f0d-7a10-48c4-9593-491976e87cdd)
+* 半加器(Half Adder)    
+![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/12.jpg?alt=media&token=a11b4489-9f77-4ec5-b615-267b5405ba05)![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/13.jpg?alt=media&token=8e614666-e3c5-4dfd-b341-9dbbdddb6984)
