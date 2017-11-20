@@ -10,4 +10,6 @@
 * 16位元加法器(Add16)    
 ![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/16.jpg?alt=media&token=61e937c4-0bfb-4800-814d-29ade007866a)![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/17.jpg?alt=media&token=f9d38976-4220-41e6-ab2a-2dc1f507f586)
 * 16位元遞增器(Inc16)    
-![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/18.jpg?alt=media&token=454c9269-8c76-4726-9b86-56ea3d9c0284)
+![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/18.jpg?alt=media&token=454c9269-8c76-4726-9b86-56ea3d9c0284)    
+* 參考連結：     
+[計算機結構 (習題：Nand2tetris硬體部分)](https://www.slideshare.net/ccckmit/nand2tetris-79925285)
