@@ -1,0 +1,3 @@
+# 171005
+* ALU    
+![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/19.jpg?alt=media&token=8106ef1f-c6bd-4da2-ab1d-de79f150c2f8)![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/20.jpg?alt=media&token=bcc40633-da27-4aa8-92ad-3a8f69ac0f0c)![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/21.jpg?alt=media&token=ba492ae5-a7a7-41f7-abc0-2b9e23b6d6a5)![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/22.jpg?alt=media&token=395935f4-2594-4ae5-b22c-d284e193a8b3)
