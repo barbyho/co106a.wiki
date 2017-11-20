@@ -5,3 +5,7 @@
 ![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/213.jpg?alt=media&token=01936f0d-7a10-48c4-9593-491976e87cdd)
 * 半加器(Half Adder)    
 ![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/12.jpg?alt=media&token=a11b4489-9f77-4ec5-b615-267b5405ba05)![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/13.jpg?alt=media&token=8e614666-e3c5-4dfd-b341-9dbbdddb6984)
+* 全加器(Full Adder)    
+![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/14.jpg?alt=media&token=75b138d5-65ee-40fc-8a2e-faf28ac2169f)![](https://firebasestorage.googleapis.com/v0/b/dfghjkl-e001e.appspot.com/o/15.jpg?alt=media&token=e83492c0-0e9d-4f3b-99ed-12bf4ee75017)
+* 16位元加法器(Add16)
+* 16位元遞增器(Inc16)
